@@ -1,0 +1,794 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Roboto+Condensed:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <div>
+        <nav class="navbar navbar-expand-lg bg-white fixed-top site-navbar">
+            <div class="container">
+                <a class="navbar-brand p-0" href="#home">
+                    <img src="images/illustration/logo.png" alt="Classic Car" class="img-fluid">
+                </a>
+
+                <button class="navbar-toggler border-0 shadow-none" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false"
+                    aria-label="Toggle navigation">
+                    <i class="bi bi-list fs-1"></i>
+                </button>
+
+                <div class="collapse navbar-collapse" id="mainNav">
+                    <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-4 text-center">
+                        <li class="nav-item">
+                            <a class="nav-link active" href="#home">HOME</a>
+                        </li>
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown"
+                                aria-expanded="false">PAGES</a>
+                            <ul class="dropdown-menu border-0 shadow-sm text-center text-lg-start">
+                                <li><a class="dropdown-item" href="#offers">BEST OFFERS</a></li>
+                                <li><a class="dropdown-item" href="#testimonial">TESTIMONIAL</a></li>
+                                <li><a class="dropdown-item" href="#contact">CONTACT</a></li>
+                            </ul>
+                        </li>
+                        <li class="nav-item"><a class="nav-link" href="#about">ABOUT</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#offers">BEST OFFERS</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#testimonial">TESTIMONIAL</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#contact">CONTACT</a></li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+
+        <section id="home">
+            <div id="heroCarousel" class="carousel slide carousel-fade hero-carousel" data-bs-ride="carousel">
+
+                <div class="carousel-inner">
+                    <div class="carousel-item active">
+                        <div class="hero-section hero-slide-1">
+                            <div class="container h-100 d-flex align-items-center">
+                                <div class="hero-content text-white">
+                                    <span class="hero-span">FIND YOUR DREAM CAR</span>
+                                    <h1 class="hero-h1">AUTO 330e iPERFORMANCE</h1>
+                                    <div class="d-flex flex-wrap align-items-center gap-4">
+                                        <span class="span-1">MODEL 2017</span>
+                                        <span class="span-2">$99,000</span>
+                                    </div>
+                                    <button class="hero-btn border-0 mt-4">SEE DETAILS <i
+                                            class="bi bi-chevron-right"></i></button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="carousel-item">
+                        <div class="hero-section hero-slide-2">
+                            <div class="container h-100 d-flex align-items-center">
+                                <div class="hero-content text-white">
+                                    <span class="hero-span">FIND YOUR DREAM CAR</span>
+                                    <h1 class="hero-h1">RANGE ROVER DISCOVERY</h1>
+                                    <div class="d-flex flex-wrap align-items-center gap-4">
+                                        <span class="span-1">MODEL 2017</span>
+                                        <span class="span-2">$84,900</span>
+                                    </div>
+                                    <button class="hero-btn border-0 mt-4">SEE DETAILS <i
+                                            class="bi bi-chevron-right"></i></button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <button class="carousel-control-prev" type="button" data-bs-target="#heroCarousel" data-bs-slide="prev">
+                    <span class="carousel-control-prev-icon"></span>
+                    <span class="visually-hidden">Previous</span>
+                </button>
+                <button class="carousel-control-next" type="button" data-bs-target="#heroCarousel" data-bs-slide="next">
+                    <span class="carousel-control-next-icon"></span>
+                    <span class="visually-hidden">Next</span>
+                </button>
+
+            </div>
+
+            <div class="drop-wrap container shadow-sm p-4 bg-body">
+                <div class="hero-sub vehicle-filters d-md-flex flex-wrpa justify-content-evenly">
+                    <div>
+                        <select class="form-select">
+                            <option>Any Make</option>
+                            <option>Agfa Toreno</option>
+                            <option>Astin Barton</option>
+                            <option>Avdi</option>
+                            <option>Bunesley</option>
+                            <option>BNQ</option>
+                            <option>Baratti</option>
+                        </select>
+                        <span class="d-block p-1">MISSING MANUFACTURER?</span>
+                    </div>
+
+                    <div>
+                        <select class="form-select">
+                            <option>Any Model</option>
+                            <option>Model 1</option>
+                            <option>Model 2</option>
+                            <option>Model 3</option>
+                            <option>Model 4</option>
+                            <option>Model 5</option>
+                            <option>Model 6</option>
+                        </select>
+                        <span class="d-block p-1">MISSING MODEL?</span>
+                    </div>
+                    <div>
+                        <select class="form-select">
+                            <option>Vehicle Status</option>
+                            <option>Status 1</option>
+                            <option>Status 2</option>
+                            <option>Status 3</option>
+                            <option>Status 4</option>
+                            <option>Status 5</option>
+                            <option>Status 6</option>
+                        </select>
+                        <span class="d-block p-1">E.G: NEW, USED, CERTIFIED</span>
+                    </div>
+                    <div>
+                        <select class="form-select">
+                            <option>Min Year</option>
+                            <option>2018</option>
+                            <option>2017</option>
+                            <option>2016</option>
+                            <option>2015</option>
+                            <option>2014</option>
+                            <option>2013</option>
+                        </select>
+                    </div>
+                    <div>
+                        <select class="form-select">
+                            <option>Max Year</option>
+                            <option>2018</option>
+                            <option>2017</option>
+                            <option>2016</option>
+                            <option>2015</option>
+                            <option>2014</option>
+                            <option>2013</option>
+                        </select>
+                    </div>
+                </div>
+                <div class="vehicle-filter-bottom d-md-flex flex-wrpa justify-content-between py-5">
+                    <div class="vehicle-price">
+                        <span>PRICE RANGE</span>
+                        <div class="vehicle-price-control py-4">
+                            <div class="vehicle-range" style="--low: 0%; --high: 82.91666666666667%;">
+                                <input type="range" id="priceMin" min="0" max="120000" step="100" value="4500"
+                                    aria-label="Minimum price">
+                                <input type="range" id="priceMax" min="0" max="120000" step="100" value="100200"
+                                    aria-label="Maximum price">
+                            </div>
+                            <div class="vehicle-price-values">
+                                <span id="priceMinValue">$0</span>
+                                <span id="priceMaxValue">$99500</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="vehicle-filter-actions">
+                        <span class="align-content-center sub-s d-block">ADVANCED SEARCH</span><button
+                            class="btn sub-btn text-white">SEARCH THE VEHICLE<span class="ps-4"><i
+                                    class="bi bi-chevron-right"></i></span></button>
+                    </div>
+
+                </div>
+
+            </div>
+
+
+        </section>
+        <section id="about">
+
+            <div class="container d-md-flex justify-content-evenly pb-5">
+                <div>
+                    <figure class="hero-sub">
+                        <img src="images\illustration\Car1.jpg" class="figure-img     img-fluid rounded w-100">
+                        <figcaption class="figure-caption">
+                            <div>
+                                <span>FIRST DRIVE REVIEW</span>
+                                <p class="car-3 d-inline px-2"><i class="bi bi-star-fill"></i><i
+                                        class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i
+                                        class="bi bi-star-fill"></i><i class="bi bi-star"></i></p>
+                            </div>
+                            <div>
+                                <div class=" border-start border-5 border-dark my-3">
+                                    <h6 class="text-black p-1">2010 Nord Bistang / YELLOW</h6>
+                                </div>
+                                <p class="py-4">Curabitur libero. Donec facilisis velit eu est. Phasellus cons quat.
+                                    Aenean vitae
+                                    quam. Vivamus et nunc. Nunc consequ sem velde metus imperdiet lacinia.</p>
+                                <button class="crd-btn text-white border-0 fw-semibold">READ MORE</button>
+                            </div>
+                        </figcaption>
+                    </figure>
+                </div>
+                <div>
+                    <figure class="hero-sub">
+                        <img src="images\illustration\Car2.jpg" class="figure-img     img-fluid rounded w-100">
+                        <figcaption class="figure-caption">
+                            <div>
+                                <span>INSTRUMENTED TEST</span>
+                                <p class="car-3 d-inline px-2"><i class="bi bi-star-fill"></i><i
+                                        class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i
+                                        class="bi bi-star-half"></i><i class="bi bi-star"></i></p>
+                            </div>
+                            <div>
+                                <div class=" border-start border-5 border-dark my-3">
+                                    <h6 class="text-black p-1">1950 Baratti / BLACK</h6>
+                                </div>
+                                <p class="py-4">Curabitur libero. Donec facilisis velit eu est. Phasellus cons quat.
+                                    Aenean vitae
+                                    quam. Vivamus et nunc. Nunc consequ sem velde metus imperdiet lacinia.</p>
+                                <button class="crd-btn text-white border-0 fw-semibold">READ MORE</button>
+                            </div>
+                        </figcaption>
+                    </figure>
+                </div>
+                <div>
+                    <figure class="hero-sub">
+                        <img src="images\illustration\Car3.jpg" class="figure-img     img-fluid rounded w-100">
+                        <figcaption class="figure-caption">
+                            <div>
+                                <span>BUYERS INFO</span>
+                                <p class="car-3 d-inline px-2"><i class="bi bi-star-fill"></i><i
+                                        class="bi bi-star-fill"></i><i class="bi bi-star-half"></i><i
+                                        class="bi bi-star"></i><i class="bi bi-star"></i></p>
+                            </div>
+                            <div>
+                                <div class=" border-start border-5 border-dark my-3">
+                                    <h6 class="text-black p-1">2013 Microdes C / WHITEW</h6>
+                                </div>
+                                <p class="py-4">Curabitur libero. Donec facilisis velit eu est. Phasellus cons quat.
+                                    Aenean vitae quam. Vivamus et nunc. Nunc consequ sem velde metus imperdiet lacinia.
+                                </p>
+                                <button class="crd-btn text-white border-0 fw-semibold">READ MORE</button>
+                            </div>
+                        </figcaption>
+                    </figure>
+                </div>
+            </div>
+
+        </section>
+
+        <section>
+            <div class="fixed-bg text-white">
+                <div class="text-center pt-5 pb-3 d-block">
+                    <img src="images\illustration\logo-s.png">
+                </div>
+                <div class="text-center">
+                    <h6>WELCOME TO CAR DEALER</h6>
+
+                    <div class="text-center d-flex justify-content-center">
+                        <p class="line-w bg-white"></p>
+                    </div>
+                </div>
+
+                <div class="d-md-flex container-md wrapper">
+                    <div class=" container-fluid px-4 text-end">
+                        <p class="px-4">Lorem ipsum dolor sit amet, consectetuer adipiscing elit diam, sed diam nonummy
+                            nibh <span class="red-text">“euismod
+                                tincidunt”</span> ut laoreet dolore magna aliquam losa volutpat. Lorem ipsum dolor sit
+                            amet,
+                            consectetuer adipiscing elit diam nonummy euismod tincidunt. </p>
+                    </div>
+                    <div class="px-5">
+                        <span class="line d-none d-md-flex bg-black"></span>
+                    </div>
+                    <div class=" container-fluid px-4">
+                        <h2 class=" fw-bold">LOREM IPSUM <span class="red-text">DOLOR</span> SIT AMET CONCATEUR DUO</h2>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+        <section id="offers">
+            <div class="container-fluid py-5">
+                <div class="text-center pb-5">
+                    <span class="border-start border-5 border-dark border-end px-4">BEST OFFERS FROM AUTOCLUB</span>
+                </div>
+                <div>
+                    <div class="text-center d-sm-flex justify-content-evenly pb-4">
+                        <div><a class=" S-anc1 text-decoration-none" href="#">MOST RESEARCHED MANUFACTURERS</a></div>
+                        <div><a class=" S-anc2 text-decoration-none" href="#">LATEST VEHICLES ON SALE</a></div>
+                    </div>
+                </div>
+                <div class="container-xl d-lg-flex justify-content-between">
+                    <div>
+                        <div>
+                            <div class="d-md-flex justify-content-evenly">
+                                <figure class="px-3">
+                                    <img src="images\illustration\best01.jpg" class="figure-img img-fluid w-100">
+                                    <figcaption>
+                                        <div class="S-1"><span>REGISTERED 2015</span></div>
+                                        <div>
+                                            <h5 class="S-2">BCD M6 Sport Hybrid</h5>
+                                        </div>
+                                        <div class="d-flex justify-content-between">
+                                            <span class="S-3">$31,900</span><span class="S-5"><img
+                                                    src="images\illustration\speed-ic.png" alt=""> 12,000 KM</span>
+                                        </div>
+                                        <div>
+                                            <span class="S-4">Used • 2015 • Automatic • White • Petrol</span>
+                                        </div>
+                                    </figcaption>
+                                </figure>
+                                <figure class="px-3">
+                                    <img src="images\illustration\best02.jpg" class="figure-img img-fluid w-100">
+                                    <figcaption>
+                                        <div class="S-1"><span>REGISTERED 2016</span></div>
+                                        <div>
+                                            <h5 class="S-2">2016 Morraro Tittarosa</h5>
+                                        </div>
+                                        <div class="d-flex justify-content-between">
+                                            <span class="S-3">$95,900</span><span class="S-5"><img
+                                                    src="images\illustration\speed-ic.png" alt=""> 99,000 KM</span>
+                                        </div>
+                                        <div>
+                                            <span class="S-4">Used • 2016 • Manual • Red • Petrol</span>
+                                        </div>
+                                    </figcaption>
+                                </figure>
+                                <figure class="px-3">
+                                    <img src="images\illustration\best03.jpg" class="figure-img img-fluid w-100">
+                                    <figcaption>
+                                        <div class="S-1"><span>REGISTERED 2015</span></div>
+                                        <div>
+                                            <h5 class="S-2">2016 Brisatti Vooron</h5>
+                                        </div>
+                                        <div class="d-flex justify-content-between">
+                                            <span class="S-3">$98,995</span><span class="S-5"><img
+                                                    src="images\illustration\speed-ic.png" alt=""> 95,000 KM</span>
+                                        </div>
+                                        <div>
+                                            <span class="S-4">Used • 2015 • Automatic • Blue • Petrol</span>
+                                        </div>
+                                    </figcaption>
+                                </figure>
+                            </div>
+                        </div>
+                        <div>
+                            <div class="d-md-flex justify-content-evenly">
+                                <figure class="px-3">
+                                    <img src="images\illustration\best04.jpg" class="figure-img img-fluid w-100">
+                                    <figcaption>
+                                        <div class="S-1"><span>REGISTERED 2017</span></div>
+                                        <div>
+                                            <h5 class="S-2">2017 Luxus-AMD C63</h5>
+                                        </div>
+                                        <div class="d-flex justify-content-between">
+                                            <span class="S-3">$31,900</span><span class="S-5"><img
+                                                    src="images\illustration\speed-ic.png" alt=""> 12,000 KM</span>
+                                        </div>
+                                        <div>
+                                            <span class="S-4">Used • 2017 • Automatic • Dark Red • Petrol </span>
+                                        </div>
+                                    </figcaption>
+                                </figure>
+                                <figure class="px-3">
+                                    <img src="images\illustration\best05.jpg" class="figure-img img-fluid w-100">
+                                    <figcaption>
+                                        <div class="S-1"><span>REGISTERED 2016</span></div>
+                                        <div>
+                                            <h5 class="S-2">Marodess - AMG</h5>
+                                        </div>
+                                        <div class="d-flex justify-content-between">
+                                            <span class="S-3">$18,995</span><span class="S-5"><img
+                                                    src="images\illustration\speed-ic.png" alt=""> 52,000 KM </span>
+                                        </div>
+                                        <div>
+                                            <span class="S-4">Used • 2016 • Automatic • Yellow • Diesel </span>
+                                        </div>
+                                    </figcaption>
+                                </figure>
+                                <figure class="px-3">
+                                    <img src="images\illustration\best06.jpg" class="figure-img img-fluid w-100">
+                                    <figcaption>
+                                        <div class="S-1"><span>REGISTERED 2017</span></div>
+                                        <div>
+                                            <h5 class="S-2">2017 Marodess - AMG</h5>
+                                        </div>
+                                        <div class="d-flex justify-content-between">
+                                            <span class="S-3">$64,380</span><span class="S-5"><img
+                                                    src="images\illustration\speed-ic.png" alt=""> 210 KM </span>
+                                        </div>
+                                        <div>
+                                            <span class="S-4">New • 2017 • Automatic • Green • Diesel </span>
+                                        </div>
+                                    </figcaption>
+                                </figure>
+                            </div>
+                        </div>
+                    </div>
+                    <div>
+                        <div class="col-12">
+                            <ul class="list-group list-group-flush text-end">
+                                <li class="list-group-item"><a class="text-decoration-none sp-a" href="#">All
+                                        manufacturers</a></li>
+                                <li class="list-group-item"><a class="text-decoration-none sp-a" href="#">ASTIN
+                                        KARTON</a>
+                                </li>
+                                <li class="list-group-item "><a class="text-decoration-none sp-a" href="#">ALPHA MGM</a>
+                                </li>
+                                <li class="list-group-item "><a class="text-decoration-none sp-a" href="#">AVDI</a></li>
+                                <li class="list-group-item "><a class="text-decoration-none sp-a" href="#">BNQ</a></li>
+                                <li class="list-group-item "><a class="text-decoration-none sp-a" href="#">LAND
+                                        QRUVER</a>
+                                </li>
+                                <li class="list-group-item "><a class="text-decoration-none sp-a" href="#">MARODESS</a>
+                                </li>
+                                <li class="list-group-item "><a class="text-decoration-none sp-a" href="#">PURCHE</a>
+                                </li>
+                                <li class="list-group-item "><a class="text-decoration-none sp-a" href="#">SALAKI</a>
+                                </li>
+                                <li class="list-group-item "><a class="text-decoration-none sp-a" href="#">TINOTA</a>
+                                </li>
+                                <li class="list-group-item "><a class="text-decoration-none sp-a" href="#">VURVU</a>
+                                </li>
+                                <li class="list-group-item "><a class="text-decoration-none sp-a" href="#">HOSHAGEN</a>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+        <div class="car-bg">
+            <div class="car-wrap text-white">
+                <div class="p-5">
+                    <div class="pb-3  text-end">
+                        <span class="car-head px-2">WORLD’S LEADING CAR DEALER</span>
+                    </div>
+                    <div class=" text-end">
+                        <h3>WELCOME TO CAR MARKETPLACE</h3>
+                    </div>
+                    <div class="car-para">
+                        <p>Curabitur libero. Donec facilisis velit eudsl est. Phasellus consequat. Aenean vita quam.
+                            Vivamus et nunc. Nunc consequat sem velde metus imperdiet lacinia. Dui estter neque
+                            molestie necd dignissim ac hendrerit quis purus. Etiam sit amet vec convallis massa
+                            scelerisque mattis. Sed placerat leo nec.</p>
+                        <p>Ipsum midne ultrices magn eu tempor quam dolor eustrl sem. Donec quis dolel Donec pede
+                            quam placerat alterl tristique faucibus posuere lobortis.</p>
+                    </div>
+                    <div>
+                        <ul class="list-unstyled py-2  text-end">
+                            <li>Donec facilisis velit eu est phasellus consequat</li>
+                            <li>Aenean vitae quam. Vivamus et nunc nunc consequat</li>
+                            <li>Sem vel metus imperdiet lacinia enean</li>
+                            <li>Dapibus aliquam augue fusce eleifend quisque tels</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <section>
+
+            <div class="sh-icon">
+                <div class="info-wrapper py-4 shadow-sm bg-white">
+                    <div class="container">
+                        <div class="row row-cols-1 row-cols-sm-2 row-cols-lg-4 g-0 text-center">
+                            <div class="col counter-item py-4 px-3">
+                                <div
+                                    class="d-flex flex-column flex-lg-row justify-content-center align-items-center gap-3">
+                                    <img src="images\illustration\ic1.png" alt="" class="img1">
+                                    <div class="caption">
+                                        <div class="txt1"><span><b class="counter-count"
+                                                    data-target="1250">1,250</b></span>
+                                        </div>
+                                        <div class="txt2">NEW CARS IN STOCK</div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col counter-item py-4 px-3">
+                                <div
+                                    class="d-flex flex-column flex-lg-row justify-content-center align-items-center gap-3">
+                                    <img src="images\illustration\ic2.png" alt="" class="img1">
+                                    <div class="caption">
+                                        <div class="txt1"><span><b class="counter-count"
+                                                    data-target="2120">2,120</b></span>+</div>
+                                        <div class="txt2">USED CARS IN STOCK</div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col counter-item py-4 px-3">
+                                <div
+                                    class="d-flex flex-column flex-lg-row justify-content-center align-items-center gap-3">
+                                    <img src="images\illustration\ic3.png" alt="" class="img1">
+                                    <div class="caption">
+                                        <div class="txt1"><span><b class="counter-count"
+                                                    data-target="9753">9,753</b></span>
+                                        </div>
+                                        <div class="txt2">HAPPY CUSTOMERS</div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col counter-item py-4 px-3">
+                                <div
+                                    class="d-flex flex-column flex-lg-row justify-content-center align-items-center gap-3">
+                                    <img src="images\illustration\ic4.png" alt="" class="img1">
+                                    <div class="caption">
+                                        <div class="txt1"><span><b class="counter-count"
+                                                    data-target="1022">1,022</b></span>
+                                        </div>
+                                        <div class="txt2">CAR SPARE PARTS</div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </section>
+        <section id="testimonial">
+            <div class="container-md">
+                <div id="testimonialCarousel" class="carousel slide testimonial-carousel" data-bs-ride="carousel">
+                    <div class="carousel-inner text-center">
+                        <div class="carousel-item active">
+                            <div class="testimonial-wrapper">
+                                <div><span><b>GEORGE SMITH,</b> Customer, BANGE RUVER Owner</span></div>
+                                <div class="py-4">
+                                    <div class="img-wrapper"><img src="images\illustration\author.png"
+                                            alt="George Smith"></div>
+                                </div>
+                                <div class="px-3 px-md-5">
+                                    <p>Donec facilisis velit eust. Phasellus cons quat. Aenean vitae quam. Vivamus et
+                                        nunc. Nunc consequsem velde metus imperdiet lacinia. Nam rutrum congue diam.
+                                        Vestibulum acda risus eros auctor egestas. Morbids sem magna, viverra quis
+                                        sollicitudin quis consectetuer quis nec magna.</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="carousel-item">
+                            <div class="testimonial-wrapper">
+                                <div><span><b>JOHN DOE,</b> Customer, BANGE RUVER DISCOVERY Owner</span></div>
+                                <div class="py-4">
+                                    <div class="img-wrapper"><img src="images\illustration\author1.png" alt="John Doe">
+                                    </div>
+                                </div>
+                                <div class="px-3 px-md-5">
+                                    <p>Donec facilisis velit eust. Phasellus cons quat. Aenean vitae quam. Vivamus et
+                                        nunc. Nunc consequsem velde metus imperdiet lacinia. Nam rutrum congue diam.
+                                        Vestibulum acda risus eros auctor egestas.</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="carousel-item">
+                            <div class="testimonial-wrapper">
+                                <div><span><b>AMANDA BROWN,</b> Customer, LUXURY SUV Owner</span></div>
+                                <div class="py-4">
+                                    <div class="img-wrapper"><img src="images\illustration\author2.png"
+                                            alt="Amanda Brown"></div>
+                                </div>
+                                <div class="px-3 px-md-5">
+                                    <p>Excellent service and a great selection of vehicles. The team made the complete
+                                        buying experience simple, comfortable and professional.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="carousel-indicators position-static mt-4 mb-0">
+                        <button type="button" data-bs-target="#testimonialCarousel" data-bs-slide-to="0" class="active"
+                            aria-current="true" aria-label="Testimonial 1"></button>
+                        <button type="button" data-bs-target="#testimonialCarousel" data-bs-slide-to="1"
+                            aria-label="Testimonial 2"></button>
+                        <button type="button" data-bs-target="#testimonialCarousel" data-bs-slide-to="2"
+                            aria-label="Testimonial 3"></button>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section>
+            <div class=" container">
+                <img src="images\background\Carbg2.jpg" class="w-100">
+            </div>
+        </section>
+
+        <section id="contact">
+            <div class="py-5 dark-bg text-white">
+                <div class="container-md">
+                    <div class="d-lg-flex justify-content-evenly">
+                        <div class="set-w px-3">
+                            <div class="py-3">
+                                <span class="foot-h px-2">LATEST NEWS</span>
+                            </div>
+                            <div class="l-txt">
+                                <span>Duis scelerisque aliquet ante donec libero pede porttitor dacu</span>
+                            </div>
+                            <div class="l-txt">
+                                <a class="text-decoration-none anc" href="#">Read More</a>
+                            </div>
+                            <div class=" my-3 border-bottom"></div>
+
+                            <div class="l-txt">
+                                <span>Duis scelerisque aliquet ante donec libero pede porttitor dacu</span>
+                            </div>
+                            <div>
+                                <a class="text-decoration-none anc" href="#">Read More</a>
+                            </div>
+                            <div class=" my-3 border-bottom"></div>
+
+                            <div class="l-txt">
+                                <span>Duis scelerisque aliquet ante donec libero pede porttitor dacu</span>
+                            </div>
+                            <div>
+                                <a class="text-decoration-none anc" href="#">Read More</a>
+                            </div>
+                        </div>
+                        <div class="set-w px-3">
+                            <div class="py-3">
+                                <span class="foot-h px-2">LATEST AUTOS</span>
+                            </div>
+                            <div>
+                                <figure class="d-flex">
+                                    <img class="px-2" src="images\illustration\latest01.jpg">
+                                    <figcaption>
+                                        <div>
+                                            <h6>VEHICLE NAME</h6>
+                                        </div>
+                                        <div class="l-txt">
+                                            <span><img src="images\illustration\speed-ic.png" alt=""> 35,000 KM</span>
+                                        </div>
+                                        <div>
+                                            <a class="text-decoration-none anc" href="#">Read More</a>
+                                        </div>
+                                    </figcaption>
+                                </figure>
+                                <div class=" my-3 border-bottom"></div>
+
+                                <figure class="d-flex">
+                                    <img class="px-2" src="images\illustration\latest02.jpg" alt="">
+                                    <figcaption>
+                                        <div>
+                                            <h6>VEHICLE NAME</h6>
+                                        </div>
+                                        <div class="l-txt">
+                                            <span><img src="images\illustration\speed-ic.png" alt=""> 35,000 KM</span>
+                                        </div>
+                                        <div>
+                                            <a class="text-decoration-none anc" href="#">Read More</a>
+                                        </div>
+                                    </figcaption>
+                                </figure>
+                                <div class=" my-3 border-bottom"></div>
+
+
+                                <figure class="d-flex">
+                                    <img class="px-2" src="images\illustration\latest03.jpg" alt="">
+                                    <figcaption>
+                                        <div>
+                                            <h6>VEHICLE NAME</h6>
+                                        </div>
+                                        <div class="l-txt">
+                                            <span><img src="images\illustration\speed-ic.png" alt=""> 35,000 KM</span>
+                                        </div>
+                                        <div>
+                                            <a class="text-decoration-none anc" href="#">Read More</a>
+                                        </div>
+                                    </figcaption>
+                                </figure>
+
+                            </div>
+                        </div>
+                        <div class="set-w px-3">
+                            <div>
+                                <div class="py-2">
+                                    <span class="foot-h px-2">FROM TWITTER</span>
+                                </div>
+                                <div class="l-txt">
+                                    <span>Duis scelerisque aliquet ante donec libero pede porttitor dacu</span>
+                                </div>
+                                <div>
+                                    <span class="anc">20 minutes ago</span>
+                                </div>
+                            </div>
+                            <div class=" my-3 border-bottom"></div>
+                            <div>
+                                <div class="l-txt">
+                                    <span>Duis scelerisque aliquet ante donec libero pede porttitor dacu</span>
+                                </div>
+                                <div>
+                                    <span class="anc">20 minutes ago</span>
+                                </div>
+                            </div>
+                            <div class=" my-3 border-bottom"></div>
+                            <div>
+                                <div class="l-txt">
+                                    <span>Duis scelerisque aliquet ante donec libero pede porttitor dacu</span>
+                                </div>
+                                <div>
+                                    <span class="anc">20 minutes ago</span>
+                                </div>
+                            </div>
+
+                        </div>
+                        <div class="set-w px-3">
+                            <div class="py-3">
+                                <span class="foot-h px-2">CONTACT US</span>
+                                <div class="py-3 l2-txt">
+                                    <span><span><i class="bi bi-geo-alt-fill"></i></span> 202 W 7th St, Suite 233 Los
+                                        Angeles, California 90014 USA</span>
+                                </div>
+                                <div class="map-bg py-5">
+                                    <ul class="list-unstyled l2-txt">
+                                        <li><span><i class="bi bi-telephone-fill"></i></span> Phone: 1-800- 624-5462
+                                        </li>
+                                        <li><span><i class="bi bi-printer-fill"></i></span> FAX: 1-800- 624-5462</li>
+                                        <li><span><i class="bi bi-envelope-fill"></i></span> Email: info@domain.com</li>
+                                    </ul>
+                                    <div class="text-center">
+                                        <a href="#" class=" l-txt">Open Location Map</a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <footer>
+            <div class="py-5 foot-bg text-white">
+                <div class="d-lg-flex flex-row-reverse justify-content-between container text-center g-foot">
+                    <div>
+                        <div>
+                            <ul class="d-flex justify-content-center list-unstyled gap-4">
+                                <li><i class="bi bi-facebook"></i></li>
+                                <li><i class="bi bi-twitter"></i></li>
+                                <li><i class="bi bi-pinterest"></i></li>
+                                <li><i class="bi bi-google"></i></li>
+                                <li><i class="bi bi-youtube"></i></li>
+                                <li><i class="bi bi-skype"></i></li>
+                            </ul>
+                        </div>
+                        <div>
+                            <ul class="list-unstyled d-flex flex-wrap justify-content-center gap-4">
+                                <li>Home</li>
+                                <li>Pages</li>
+                                <li>About</li>
+                                <li>Services</li>
+                                <li>Blog</li>
+                                <li>Contact</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="d-lg-flex">
+                        <div class=" py-3">
+                            <img src="images\illustration\logo2.png" alt="">
+                        </div>
+                        <div class="align-content-end">
+                            <span>© 2017 Designed & Powered by Mecovache</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </footer>
+    </div>
+
+
+
+
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="javascript/script.js"></script>
+</body>
+
+</html>
